@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
     <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
@@ -12,174 +12,8 @@
         <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100;200;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet" />
         <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" rel="stylesheet" />
         <link href="css/styles.css" rel="stylesheet" />
-        <style>
-            @keyframes fadeInDown {
-                from {
-                    opacity: 0;
-                    transform: translateY(-30px);
-                }
-                to {
-                    opacity: 1;
-                    transform: translateY(0);
-                }
-            }
-            @keyframes fadeInUp {
-                from {
-                    opacity: 0;
-                    transform: translateY(30px);
-                }
-                to {
-                    opacity: 1;
-                    transform: translateY(0);
-                }
-            }
-            html {
-                scroll-behavior: smooth;
-            }
-            .project-card:hover {
-                transform: translateY(-8px);
-                box-shadow: 0 20px 55px rgba(45, 55, 72, 0.16) !important;
-            }
-            .project-grid {
-                align-items: flex-start;
-            }
-            .project-card {
-                height: auto;
-            }
-            .project-content {
-                padding: clamp(1.25rem, 3vw, 2rem);
-            }
-            .project-card:hover .overlay {
-                opacity: 1;
-            }
-            .project-card:hover .project-media img {
-                transform: scale(1.035);
-            }
-            .project-filter-nav a:hover {
-                transform: translateY(-2px);
-                box-shadow: 0 8px 18px rgba(30, 58, 138, 0.16);
-            }
-            .project-filter-list {
-                display: flex;
-                flex-wrap: wrap;
-                justify-content: center;
-                gap: 0.55rem;
-                overflow: visible;
-            }
-            .project-filter-btn {
-                flex: 0 0 auto;
-                background: #ffffff;
-                color: #2d3748;
-                border: 1px solid rgba(45, 55, 72, 0.14);
-                border-radius: 999px;
-                padding: 0.55rem 1rem;
-                font-weight: 700;
-                transition: all 0.2s ease;
-                white-space: nowrap;
-            }
-            .project-filter-btn:hover {
-                transform: translateY(-2px);
-                box-shadow: 0 8px 18px rgba(30, 58, 138, 0.16);
-            }
-            .project-filter-btn.is-active {
-                background: linear-gradient(135deg, #111827 0%, #1e3a8a 58%, #38bdf8 100%);
-                color: #ffffff;
-                border-color: transparent;
-            }
-            .project-card-shell.is-hidden {
-                display: none;
-            }
-            .project-category-link {
-                appearance: none;
-                background: none;
-                border: 0;
-                color: #1e3a8a;
-                font: inherit;
-                font-weight: 700;
-                padding: 0;
-            }
-            .project-image-placeholder {
-                background: linear-gradient(135deg, #e0e7ff 0%, #f8fafc 50%, #f0fdfa 100%);
-                display: flex;
-                align-items: center;
-                justify-content: center;
-            }
-            .project-media {
-                position: relative;
-                aspect-ratio: 16 / 9;
-                min-height: 0;
-                overflow: hidden;
-            }
-            .project-media img {
-                display: block;
-                width: 100%;
-                height: 100%;
-                transition: transform 0.4s ease;
-            }
-            .project-media--logo {
-                background: var(--project-media-bg, linear-gradient(135deg, #ffffff 0%, #f7fafc 100%));
-            }
-            .project-media--logo img {
-                object-fit: contain;
-                padding: clamp(0.65rem, 2.4vw, 1.4rem);
-                filter: drop-shadow(0 12px 20px rgba(15, 23, 42, 0.16));
-            }
-            .project-media--logo.project-media--white-logo img {
-                filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.2));
-            }
-            .project-media--screenshot img {
-                object-fit: cover;
-                padding: 0;
-                background: #f8fafc;
-            }
-            .project-action {
-                width: fit-content;
-                max-width: 100%;
-            }
-            .tech-badges .badge {
-                white-space: normal;
-                text-align: left;
-            }
-            @media (max-width: 991.98px) {
-                .project-filter-nav {
-                    position: static !important;
-                }
-                .project-card:hover {
-                    transform: none;
-                }
-            }
-            @media (max-width: 575.98px) {
-                section.py-5 {
-                    padding-top: 2rem !important;
-                    padding-bottom: 2rem !important;
-                }
-                .project-filter-nav {
-                    border-radius: 0.85rem !important;
-                    padding: 0.65rem !important;
-                }
-                .project-filter-btn {
-                    flex: 1 1 calc(50% - 0.55rem);
-                    min-width: 0;
-                    padding-inline: 0.7rem !important;
-                    white-space: normal;
-                }
-                .project-content {
-                    padding: 1.1rem;
-                }
-                .project-media {
-                    aspect-ratio: 4 / 3;
-                }
-                .project-media--logo img {
-                    padding: 0.8rem;
-                }
-                .project-action {
-                    width: 100%;
-                    text-align: center;
-                }
-            }
-        </style>
     </head>
-    <body class="d-flex flex-column h-100 bg-light">
+    <body class="d-flex flex-column h-100 bg-light projects-page" data-theme="dark">
         <main class="flex-shrink-0">
             <!-- Navigation-->
             <nav class="navbar navbar-expand-lg navbar-light py-3" style="background: #0b1220; box-shadow: 0 10px 30px rgba(5, 9, 20, 0.16); border-radius: 0; transition: background 0.3s">
@@ -202,9 +36,55 @@
             <!-- Projects Section-->
             <section class="py-5" style="background: linear-gradient(135deg, #f5f7fa 0%, #dbe6f3 100%); min-height: 100vh">
                 <div class="container px-4 px-lg-5 mb-5">
-                    <div class="text-center mb-4" style="animation: fadeInDown 0.8s ease-out">
-                        <h1 class="display-4 fw-bolder mb-3"><span class="gradient-text" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 58%, #38bdf8 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text">Mes Projets</span></h1>
-                        <p class="lead" style="color: #4a5568; max-width: 760px; margin: 0 auto">Une sélection de projets académiques et techniques en IA, systèmes intelligents, sécurité, web, microservices et mobile.</p>
+                    <section class="project-orbit mb-5" aria-label="Projets à la une">
+                        <div class="project-orbit-heading">
+                            <span class="project-orbit-kicker">SELECTED WORK / 01—03</span>
+                            <span class="project-orbit-hint">Le flux continue · survolez pour suspendre</span>
+                        </div>
+                        <div class="project-orbit-viewport">
+                            <div class="project-orbit-track">
+                                <a class="project-orbit-card" href="https://github.com/Oumhella/IntelliOps-Platform" target="_blank" rel="noopener noreferrer">
+                                    <span class="project-orbit-index">01</span>
+                                    <span class="project-orbit-category">STECHIT · Stage Full-Stack &amp; DevSecOps · 2026</span>
+                                    <strong>IntelliOps — Plateforme e-commerce cloud-native</strong>
+                                    <span class="project-orbit-arrow" aria-hidden="true">CODE + GITOPS ↗</span>
+                                </a>
+                                <a class="project-orbit-card" href="https://github.com/Oumhella/smartdocs-rag" target="_blank" rel="noopener noreferrer">
+                                    <span class="project-orbit-index">02</span>
+                                    <span class="project-orbit-category">Projet personnel · IA générative · 2026</span>
+                                    <strong>SmartDocs — Assistant documentaire RAG</strong>
+                                    <span class="project-orbit-arrow" aria-hidden="true">EXPLORE ↗</span>
+                                </a>
+                                <a class="project-orbit-card" href="https://github.com/alaaaa-ae/Smart-Health-Nation-Microservices" target="_blank" rel="noopener noreferrer">
+                                    <span class="project-orbit-index">03</span>
+                                    <span class="project-orbit-category">ENSA Tétouan · Urbanisation SI · 2026–2027</span>
+                                    <strong>Maroc Smart Health Nation</strong>
+                                    <span class="project-orbit-arrow" aria-hidden="true">EXPLORE ↗</span>
+                                </a>
+                                <a class="project-orbit-card" href="https://github.com/Oumhella/IntelliOps-Platform" target="_blank" rel="noopener noreferrer">
+                                    <span class="project-orbit-index">01</span>
+                                    <span class="project-orbit-category">STECHIT · Stage Full-Stack &amp; DevSecOps · 2026</span>
+                                    <strong>IntelliOps — Plateforme e-commerce cloud-native</strong>
+                                    <span class="project-orbit-arrow" aria-hidden="true">CODE + GITOPS ↗</span>
+                                </a>
+                                <a class="project-orbit-card" href="https://github.com/Oumhella/smartdocs-rag" target="_blank" rel="noopener noreferrer">
+                                    <span class="project-orbit-index">02</span>
+                                    <span class="project-orbit-category">Projet personnel · IA générative · 2026</span>
+                                    <strong>SmartDocs — Assistant documentaire RAG</strong>
+                                    <span class="project-orbit-arrow" aria-hidden="true">EXPLORE ↗</span>
+                                </a>
+                                <a class="project-orbit-card" href="https://github.com/alaaaa-ae/Smart-Health-Nation-Microservices" target="_blank" rel="noopener noreferrer">
+                                    <span class="project-orbit-index">03</span>
+                                    <span class="project-orbit-category">ENSA Tétouan · Urbanisation SI · 2026–2027</span>
+                                    <strong>Maroc Smart Health Nation</strong>
+                                    <span class="project-orbit-arrow" aria-hidden="true">EXPLORE ↗</span>
+                                </a>
+                            </div>
+                        </div>
+                    </section>
+                    <div class="text-center mb-5 project-index-heading">
+                        <h1 class="display-4 fw-bolder mb-3"><span class="gradient-text">Mes Projets</span></h1>
+                        <p class="lead">Une sélection façonnée entre ingénierie logicielle, plateformes distribuées et intelligence artificielle.</p>
                     </div>
                     <div class="project-filter-nav mb-4" style="position: sticky; top: 0.75rem; z-index: 5; background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(16px); border: 1px solid rgba(30, 58, 138, 0.16); border-radius: 1rem; padding: 0.85rem; box-shadow: 0 10px 30px rgba(17, 24, 39, 0.08)">
                         <div class="project-filter-list" role="list" aria-label="Filtrer les projets">
@@ -244,8 +124,107 @@
                     </div>
                     <p class="small fw-bold mb-4" id="project-filter-status" style="color: #5f6b7a" aria-live="polite">Tous les projets sont affichés.</p>
                     <div class="row g-4 project-grid" id="all-projects">
-                        <div class="col-lg-6 project-card-shell" data-category="devops-cloud">
-                            <div class="project-card" style="background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(20px); border-radius: 1.25rem; overflow: hidden; box-shadow: 0 10px 32px rgba(45, 55, 72, 0.09); border: 1px solid rgba(255, 255, 255, 0.72); transition: all 0.35s ease; animation: fadeInUp 0.6s ease-out 0.1s both">
+                        <div class="col-lg-6 project-card-shell" data-category="microservices" data-reveal="true">
+                            <div class="project-card">
+                                <div class="image-container project-image-placeholder project-media project-media--logo">
+                                    <img src="assets/logo.jfif" alt="Architecture IntelliOps" />
+                                    <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(17, 24, 39, 0.58), rgba(30, 58, 138, 0.54)); opacity: 0; transition: opacity 0.3s ease"></div>
+                                </div>
+                                <div class="project-content">
+                                    <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                                        <span class="badge" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); color: white; padding: 0.45rem 0.75rem; border-radius: 999px; font-size: 0.78rem">STECHIT · Stage Full-Stack &amp; DevSecOps · 2026</span>
+                                        <button class="small project-category-link" type="button" data-filter="microservices">Microservices</button>
+                                    </div>
+                                    <h2 class="fw-bold mb-3">IntelliOps — Plateforme e-commerce cloud-native</h2>
+                                    <p class="project-summary mb-2">Plateforme d’opérations e-commerce composée de 14 microservices, conçue pour orchestrer commandes, stocks, livraisons, notifications et intégrations marchandes.</p>
+                                    <p class="project-details mb-3">Développement en Java / Spring Boot et Angular avec PostgreSQL et Kafka. Déploiement Kubernetes piloté par Argo CD, pipelines CI/CD avec Trivy et Gitleaks, secrets gérés par Vault, intégrations Shopify / WooCommerce et service analytique conversationnel propulsé par LLM.</p>
+                                    <div class="tech-badges" style="display: flex; flex-wrap: wrap; gap: 0.45rem">
+                                        <span class="badge">Spring Boot</span>
+                                        <span class="badge">Angular</span>
+                                        <span class="badge">Kafka</span>
+                                        <span class="badge">Kubernetes</span>
+                                        <span class="badge">Argo CD</span>
+                                        <span class="badge">DevSecOps</span>
+                                        <span class="badge">MCP</span>
+                                        <span class="badge">LLM</span>
+                                    </div>
+                                    <div class="project-actions">
+                                        <a class="btn btn-primary mt-4 project-action" href="https://github.com/Oumhella/IntelliOps-Platform" target="_blank" rel="noopener noreferrer" aria-label="IntelliOps — Plateforme e-commerce cloud-native — Code source">
+                                            <i class="bi me-2 bi-code-slash"></i>
+                                            <span>Code source</span>
+                                        </a>
+                                        <a class="btn btn-primary mt-4 project-action" href="https://github.com/Oumhella/IntelliOps-GitOps" target="_blank" rel="noopener noreferrer" aria-label="IntelliOps — Plateforme e-commerce cloud-native — Déploiement GitOps">
+                                            <i class="bi me-2 bi-cloud-arrow-up"></i>
+                                            <span>Déploiement GitOps</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6 project-card-shell" data-category="ml-ai" data-reveal="true">
+                            <div class="project-card">
+                                <div class="image-container project-image-placeholder project-media project-media--logo">
+                                    <img src="assets/rag.png" alt="SmartDocs — Assistant documentaire RAG" />
+                                    <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(17, 24, 39, 0.58), rgba(30, 58, 138, 0.54)); opacity: 0; transition: opacity 0.3s ease"></div>
+                                </div>
+                                <div class="project-content">
+                                    <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                                        <span class="badge" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); color: white; padding: 0.45rem 0.75rem; border-radius: 999px; font-size: 0.78rem">Projet personnel · IA générative · 2026</span>
+                                        <button class="small project-category-link" type="button" data-filter="ml-ai">ML &amp; systèmes intelligents</button>
+                                    </div>
+                                    <h2 class="fw-bold mb-3">SmartDocs — Assistant documentaire RAG</h2>
+                                    <p class="project-summary mb-2">Assistant qui transforme des documents PDF, TXT et Markdown en réponses contextualisées, sourcées et consultables.</p>
+                                    <p class="project-details mb-3">Pipeline RAG avec Python, Sentence Transformers et ChromaDB, API FastAPI intégrant Groq, citations avec filtrage par pertinence, interface Streamlit avec authentification Clerk et évaluation de la recherche via Hit Rate@K et MRR.</p>
+                                    <div class="tech-badges" style="display: flex; flex-wrap: wrap; gap: 0.45rem">
+                                        <span class="badge">Python</span>
+                                        <span class="badge">FastAPI</span>
+                                        <span class="badge">RAG</span>
+                                        <span class="badge">ChromaDB</span>
+                                        <span class="badge">Groq</span>
+                                        <span class="badge">Streamlit</span>
+                                        <span class="badge">Docker</span>
+                                    </div>
+                                    <div class="project-actions">
+                                        <a class="btn btn-primary mt-4 project-action" href="https://github.com/Oumhella/smartdocs-rag" target="_blank" rel="noopener noreferrer" aria-label="SmartDocs — Assistant documentaire RAG — Voir mes dépôts">
+                                            <i class="bi me-2 bi-github"></i>
+                                            <span>Voir mes dépôts</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6 project-card-shell" data-category="microservices" data-reveal="true">
+                            <div class="project-card">
+                                <div class="image-container project-image-placeholder project-media project-media--logo">
+                                    <img src="assets/MSI.png" alt="Maroc Smart Health Nation" />
+                                    <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(17, 24, 39, 0.58), rgba(30, 58, 138, 0.54)); opacity: 0; transition: opacity 0.3s ease"></div>
+                                </div>
+                                <div class="project-content">
+                                    <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                                        <span class="badge" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); color: white; padding: 0.45rem 0.75rem; border-radius: 999px; font-size: 0.78rem">ENSA Tétouan · Urbanisation SI · 2026–2027</span>
+                                        <button class="small project-category-link" type="button" data-filter="microservices">Microservices</button>
+                                    </div>
+                                    <h2 class="fw-bold mb-3">Maroc Smart Health Nation</h2>
+                                    <p class="project-summary mb-2">Écosystème de veille sanitaire qui relie pharmacies, alertes publiques et services d’information multilingues.</p>
+                                    <p class="project-details mb-3">Conçu deux microservices — Pharmacy Sentinel Network et Multilingual Citizen Layer — avec détection d’anomalies par province, alertes en arabe, darija, amazigh et français, et chatbot LLM pour expliquer les signaux. Modélisation BPMN et déploiement sur Proxmox.</p>
+                                    <div class="tech-badges" style="display: flex; flex-wrap: wrap; gap: 0.45rem">
+                                        <span class="badge">Microservices</span>
+                                        <span class="badge">BPMN</span>
+                                        <span class="badge">LLM</span>
+                                        <span class="badge">Multilingue</span>
+                                        <span class="badge">Proxmox</span>
+                                    </div>
+                                    <div class="project-actions">
+                                        <a class="btn btn-primary mt-4 project-action" href="https://github.com/alaaaa-ae/Smart-Health-Nation-Microservices" target="_blank" rel="noopener noreferrer" aria-label="Maroc Smart Health Nation — Voir mes dépôts">
+                                            <i class="bi me-2 bi-github"></i>
+                                            <span>Voir mes dépôts</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6 project-card-shell" data-category="devops-cloud" data-reveal="true">
+                            <div class="project-card">
                                 <div class="image-container project-image-placeholder project-media project-media--screenshot">
                                     <img src="assets/docker1.png" alt="Docker Project" />
                                     <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(17, 24, 39, 0.58), rgba(30, 58, 138, 0.54)); opacity: 0; transition: opacity 0.3s ease"></div>
@@ -255,25 +234,27 @@
                                         <span class="badge" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); color: white; padding: 0.45rem 0.75rem; border-radius: 999px; font-size: 0.78rem">DevOps - Projet e-commerce</span>
                                         <button class="small project-category-link" type="button" data-filter="devops-cloud">DevOps &amp; Cloud</button>
                                     </div>
-                                    <h2 class="fw-bold mb-3" style="color: #2d3748; font-size: 1.45rem; line-height: 1.25">Environnement de développement web avec Docker sous Linux</h2>
-                                    <p class="mb-2" style="color: #4a5568; line-height: 1.65">Création d'une image Docker intégrant un environnement complet PHP/Laravel avec partage via Docker Hub.</p>
-                                    <p class="mb-3" style="color: #5f6b7a; line-height: 1.65">Gestion du code source via GitHub, organisation du travail en équipe avec Jira, mise en place d'un pipeline CI/CD et développement d'un site e-commerce PenguinShop.</p>
+                                    <h2 class="fw-bold mb-3">Environnement de développement web avec Docker sous Linux</h2>
+                                    <p class="project-summary mb-2">Création d'une image Docker intégrant un environnement complet PHP/Laravel avec partage via Docker Hub.</p>
+                                    <p class="project-details mb-3">Gestion du code source via GitHub, organisation du travail en équipe avec Jira, mise en place d'un pipeline CI/CD et développement d'un site e-commerce PenguinShop.</p>
                                     <div class="tech-badges" style="display: flex; flex-wrap: wrap; gap: 0.45rem">
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Docker</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Laravel</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">CI/CD</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">GitHub</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Jira</span>
+                                        <span class="badge">Docker</span>
+                                        <span class="badge">Laravel</span>
+                                        <span class="badge">CI/CD</span>
+                                        <span class="badge">GitHub</span>
+                                        <span class="badge">Jira</span>
                                     </div>
-                                    <a class="btn btn-primary mt-4 project-action" href="https://github.com/Oumhella/PenguinShop" target="_blank" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); border: none; border-radius: 1.5rem; padding: 0.72rem 1.5rem; font-weight: 600; box-shadow: 0 4px 15px rgba(17, 24, 39, 0.24); transition: all 0.3s ease">
-                                        <i class="bi me-2 bi-github"></i>
-                                        <span>Voir sur GitHub</span>
-                                    </a>
+                                    <div class="project-actions">
+                                        <a class="btn btn-primary mt-4 project-action" href="https://github.com/Oumhella/PenguinShop" target="_blank" rel="noopener noreferrer" aria-label="Environnement de développement web avec Docker sous Linux — Voir sur GitHub">
+                                            <i class="bi me-2 bi-github"></i>
+                                            <span>Voir sur GitHub</span>
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
-                        <div class="col-lg-6 project-card-shell" data-category="web-jee">
-                            <div class="project-card" style="background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(20px); border-radius: 1.25rem; overflow: hidden; box-shadow: 0 10px 32px rgba(45, 55, 72, 0.09); border: 1px solid rgba(255, 255, 255, 0.72); transition: all 0.35s ease; animation: fadeInUp 0.6s ease-out 0.18s both">
+                        <div class="col-lg-6 project-card-shell" data-category="web-jee" data-reveal="true">
+                            <div class="project-card">
                                 <div class="image-container project-image-placeholder project-media project-media--screenshot">
                                     <img src="assets/image.png" alt="Hotel Management" />
                                     <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(17, 24, 39, 0.58), rgba(30, 58, 138, 0.54)); opacity: 0; transition: opacity 0.3s ease"></div>
@@ -283,22 +264,24 @@
                                         <span class="badge" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); color: white; padding: 0.45rem 0.75rem; border-radius: 999px; font-size: 0.78rem">Développement web</span>
                                         <button class="small project-category-link" type="button" data-filter="web-jee">Développement web / JEE</button>
                                     </div>
-                                    <h2 class="fw-bold mb-3" style="color: #2d3748; font-size: 1.45rem; line-height: 1.25">Hotel Management System</h2>
-                                    <p class="mb-2" style="color: #4a5568; line-height: 1.65">Réalisation complète d'un système de gestion hôtelière.</p>
-                                    <p class="mb-3" style="color: #5f6b7a; line-height: 1.65">Analyse fonctionnelle, conception technique et développement en PHP avec une base de données MySQL pour gérer les opérations principales d'un hôtel.</p>
+                                    <h2 class="fw-bold mb-3">Hotel Management System</h2>
+                                    <p class="project-summary mb-2">Réalisation complète d'un système de gestion hôtelière.</p>
+                                    <p class="project-details mb-3">Analyse fonctionnelle, conception technique et développement en PHP avec une base de données MySQL pour gérer les opérations principales d'un hôtel.</p>
                                     <div class="tech-badges" style="display: flex; flex-wrap: wrap; gap: 0.45rem">
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">PHP</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">MySQL</span>
+                                        <span class="badge">PHP</span>
+                                        <span class="badge">MySQL</span>
                                     </div>
-                                    <a class="btn btn-primary mt-4 project-action" href="https://github.com/Oumhella" target="_blank" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); border: none; border-radius: 1.5rem; padding: 0.72rem 1.5rem; font-weight: 600; box-shadow: 0 4px 15px rgba(17, 24, 39, 0.24); transition: all 0.3s ease">
-                                        <i class="bi me-2 bi-github"></i>
-                                        <span>Voir sur GitHub</span>
-                                    </a>
+                                    <div class="project-actions">
+                                        <a class="btn btn-primary mt-4 project-action" target="_blank" rel="noopener noreferrer" aria-label="Hotel Management System — Voir sur GitHub">
+                                            <i class="bi me-2 bi-github"></i>
+                                            <span>Voir sur GitHub</span>
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
-                        <div class="col-lg-6 project-card-shell" data-category="web-jee">
-                            <div class="project-card" style="background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(20px); border-radius: 1.25rem; overflow: hidden; box-shadow: 0 10px 32px rgba(45, 55, 72, 0.09); border: 1px solid rgba(255, 255, 255, 0.72); transition: all 0.35s ease; animation: fadeInUp 0.6s ease-out 0.26s both">
+                        <div class="col-lg-6 project-card-shell" data-category="web-jee" data-reveal="true">
+                            <div class="project-card">
                                 <div class="image-container project-image-placeholder project-media project-media--screenshot">
                                     <img src="assets/VerdeNet.png" alt="VerdeNet Project" />
                                     <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(17, 24, 39, 0.58), rgba(30, 58, 138, 0.54)); opacity: 0; transition: opacity 0.3s ease"></div>
@@ -308,24 +291,26 @@
                                         <span class="badge" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); color: white; padding: 0.45rem 0.75rem; border-radius: 999px; font-size: 0.78rem">Développement web</span>
                                         <button class="small project-category-link" type="button" data-filter="web-jee">Développement web / JEE</button>
                                     </div>
-                                    <h2 class="fw-bold mb-3" style="color: #2d3748; font-size: 1.45rem; line-height: 1.25">VerdeNet</h2>
-                                    <p class="mb-2" style="color: #4a5568; line-height: 1.65">Plateforme web complète mettant en relation des clients avec des professionnels pour des services à domicile.</p>
-                                    <p class="mb-3" style="color: #5f6b7a; line-height: 1.65">Gestion du cycle de vie d'une intervention, depuis la demande initiale jusqu'à la facturation et l'évaluation mutuelle, avec Laravel, VueJS, Tailwind et MySQL.</p>
+                                    <h2 class="fw-bold mb-3">VerdeNet</h2>
+                                    <p class="project-summary mb-2">Plateforme web complète mettant en relation des clients avec des professionnels pour des services à domicile.</p>
+                                    <p class="project-details mb-3">Gestion du cycle de vie d'une intervention, depuis la demande initiale jusqu'à la facturation et l'évaluation mutuelle, avec Laravel, VueJS, Tailwind et MySQL.</p>
                                     <div class="tech-badges" style="display: flex; flex-wrap: wrap; gap: 0.45rem">
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Laravel</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">VueJS</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Tailwind</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">MySQL</span>
+                                        <span class="badge">Laravel</span>
+                                        <span class="badge">VueJS</span>
+                                        <span class="badge">Tailwind</span>
+                                        <span class="badge">MySQL</span>
                                     </div>
-                                    <a class="btn btn-primary mt-4 project-action" href="https://github.com/douae-rohand/service_Pro" target="_blank" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); border: none; border-radius: 1.5rem; padding: 0.72rem 1.5rem; font-weight: 600; box-shadow: 0 4px 15px rgba(17, 24, 39, 0.24); transition: all 0.3s ease">
-                                        <i class="bi me-2 bi-github"></i>
-                                        <span>Voir sur GitHub</span>
-                                    </a>
+                                    <div class="project-actions">
+                                        <a class="btn btn-primary mt-4 project-action" href="https://github.com/douae-rohand/service_Pro" target="_blank" rel="noopener noreferrer" aria-label="VerdeNet — Voir sur GitHub">
+                                            <i class="bi me-2 bi-github"></i>
+                                            <span>Voir sur GitHub</span>
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
-                        <div class="col-lg-6 project-card-shell" data-category="java-systems">
-                            <div class="project-card" style="background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(20px); border-radius: 1.25rem; overflow: hidden; box-shadow: 0 10px 32px rgba(45, 55, 72, 0.09); border: 1px solid rgba(255, 255, 255, 0.72); transition: all 0.35s ease; animation: fadeInUp 0.6s ease-out 0.33999999999999997s both">
+                        <div class="col-lg-6 project-card-shell" data-category="java-systems" data-reveal="true">
+                            <div class="project-card">
                                 <div class="image-container project-image-placeholder project-media project-media--screenshot">
                                     <img src="assets/gameacc.png" alt="Java Game" />
                                     <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(17, 24, 39, 0.58), rgba(30, 58, 138, 0.54)); opacity: 0; transition: opacity 0.3s ease"></div>
@@ -335,24 +320,26 @@
                                         <span class="badge" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); color: white; padding: 0.45rem 0.75rem; border-radius: 999px; font-size: 0.78rem">Java &amp; systèmes</span>
                                         <button class="small project-category-link" type="button" data-filter="java-systems">Java &amp; systèmes</button>
                                     </div>
-                                    <h2 class="fw-bold mb-3" style="color: #2d3748; font-size: 1.45rem; line-height: 1.25">Jeu de Tir Spatial 2D en Java</h2>
-                                    <p class="mb-2" style="color: #4a5568; line-height: 1.65">Jeu vidéo 2D avec modes solo et multijoueur.</p>
-                                    <p class="mb-3" style="color: #5f6b7a; line-height: 1.65">Développement avec JavaFX, Sockets TCP et architecture MVC pour structurer la logique de jeu, l'affichage et la communication réseau.</p>
+                                    <h2 class="fw-bold mb-3">Jeu de Tir Spatial 2D en Java</h2>
+                                    <p class="project-summary mb-2">Jeu vidéo 2D avec modes solo et multijoueur.</p>
+                                    <p class="project-details mb-3">Développement avec JavaFX, Sockets TCP et architecture MVC pour structurer la logique de jeu, l'affichage et la communication réseau.</p>
                                     <div class="tech-badges" style="display: flex; flex-wrap: wrap; gap: 0.45rem">
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Java</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">JavaFX</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Sockets</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">MVC</span>
+                                        <span class="badge">Java</span>
+                                        <span class="badge">JavaFX</span>
+                                        <span class="badge">Sockets</span>
+                                        <span class="badge">MVC</span>
                                     </div>
-                                    <a class="btn btn-primary mt-4 project-action" href="https://github.com/Oumhella/JAVA_jeudetir_Vfin" target="_blank" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); border: none; border-radius: 1.5rem; padding: 0.72rem 1.5rem; font-weight: 600; box-shadow: 0 4px 15px rgba(17, 24, 39, 0.24); transition: all 0.3s ease">
-                                        <i class="bi me-2 bi-github"></i>
-                                        <span>Voir sur GitHub</span>
-                                    </a>
+                                    <div class="project-actions">
+                                        <a class="btn btn-primary mt-4 project-action" href="https://github.com/Oumhella/JAVA_jeudetir_Vfin" target="_blank" rel="noopener noreferrer" aria-label="Jeu de Tir Spatial 2D en Java — Voir sur GitHub">
+                                            <i class="bi me-2 bi-github"></i>
+                                            <span>Voir sur GitHub</span>
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
-                        <div class="col-lg-6 project-card-shell" data-category="java-systems">
-                            <div class="project-card" style="background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(20px); border-radius: 1.25rem; overflow: hidden; box-shadow: 0 10px 32px rgba(45, 55, 72, 0.09); border: 1px solid rgba(255, 255, 255, 0.72); transition: all 0.35s ease; animation: fadeInUp 0.6s ease-out 0.42000000000000004s both">
+                        <div class="col-lg-6 project-card-shell" data-category="java-systems" data-reveal="true">
+                            <div class="project-card">
                                 <div class="image-container project-image-placeholder project-media project-media--screenshot">
                                     <img src="assets/apiSGBDF.png" alt="Java API" />
                                     <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(17, 24, 39, 0.58), rgba(30, 58, 138, 0.54)); opacity: 0; transition: opacity 0.3s ease"></div>
@@ -362,24 +349,26 @@
                                         <span class="badge" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); color: white; padding: 0.45rem 0.75rem; border-radius: 999px; font-size: 0.78rem">Java &amp; systèmes</span>
                                         <button class="small project-category-link" type="button" data-filter="java-systems">Java &amp; systèmes</button>
                                     </div>
-                                    <h2 class="fw-bold mb-3" style="color: #2d3748; font-size: 1.45rem; line-height: 1.25">API Java Multi-SGBD</h2>
-                                    <p class="mb-2" style="color: #4a5568; line-height: 1.65">API modulaire pour opérations CRUD sur plusieurs systèmes de gestion de bases de données.</p>
-                                    <p class="mb-3" style="color: #5f6b7a; line-height: 1.65">Support de MySQL, PostgreSQL et SQL Server avec configuration centralisée, architecture extensible et tests JUnit.</p>
+                                    <h2 class="fw-bold mb-3">API Java Multi-SGBD</h2>
+                                    <p class="project-summary mb-2">API modulaire pour opérations CRUD sur plusieurs systèmes de gestion de bases de données.</p>
+                                    <p class="project-details mb-3">Support de MySQL, PostgreSQL et SQL Server avec configuration centralisée, architecture extensible et tests JUnit.</p>
                                     <div class="tech-badges" style="display: flex; flex-wrap: wrap; gap: 0.45rem">
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Java 17</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Maven</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">JDBC</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">JUnit</span>
+                                        <span class="badge">Java 17</span>
+                                        <span class="badge">Maven</span>
+                                        <span class="badge">JDBC</span>
+                                        <span class="badge">JUnit</span>
                                     </div>
-                                    <a class="btn btn-primary mt-4 project-action" href="https://github.com/Oumhella/Java_API" target="_blank" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); border: none; border-radius: 1.5rem; padding: 0.72rem 1.5rem; font-weight: 600; box-shadow: 0 4px 15px rgba(17, 24, 39, 0.24); transition: all 0.3s ease">
-                                        <i class="bi me-2 bi-github"></i>
-                                        <span>Voir sur GitHub</span>
-                                    </a>
+                                    <div class="project-actions">
+                                        <a class="btn btn-primary mt-4 project-action" href="https://github.com/Oumhella/Java_API" target="_blank" rel="noopener noreferrer" aria-label="API Java Multi-SGBD — Voir sur GitHub">
+                                            <i class="bi me-2 bi-github"></i>
+                                            <span>Voir sur GitHub</span>
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
-                        <div class="col-lg-6 project-card-shell" data-category="web-jee">
-                            <div class="project-card" style="background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(20px); border-radius: 1.25rem; overflow: hidden; box-shadow: 0 10px 32px rgba(45, 55, 72, 0.09); border: 1px solid rgba(255, 255, 255, 0.72); transition: all 0.35s ease; animation: fadeInUp 0.6s ease-out 0.5s both">
+                        <div class="col-lg-6 project-card-shell" data-category="web-jee" data-reveal="true">
+                            <div class="project-card">
                                 <div class="image-container project-image-placeholder project-media project-media--screenshot">
                                     <img src="assets/coupe3.png" alt="CAN Website" />
                                     <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(17, 24, 39, 0.58), rgba(30, 58, 138, 0.54)); opacity: 0; transition: opacity 0.3s ease"></div>
@@ -389,23 +378,25 @@
                                         <span class="badge" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); color: white; padding: 0.45rem 0.75rem; border-radius: 999px; font-size: 0.78rem">Développement web</span>
                                         <button class="small project-category-link" type="button" data-filter="web-jee">Développement web / JEE</button>
                                     </div>
-                                    <h2 class="fw-bold mb-3" style="color: #2d3748; font-size: 1.45rem; line-height: 1.25">Site Web CAN Maroc 2025</h2>
-                                    <p class="mb-2" style="color: #4a5568; line-height: 1.65">Site web interactif dédié à la CAN Maroc 2025.</p>
-                                    <p class="mb-3" style="color: #5f6b7a; line-height: 1.65">Interface responsive, animations JavaScript et intégration Bootstrap pour présenter l'événement de manière claire et dynamique.</p>
+                                    <h2 class="fw-bold mb-3">Site Web CAN Maroc 2025</h2>
+                                    <p class="project-summary mb-2">Site web interactif dédié à la CAN Maroc 2025.</p>
+                                    <p class="project-details mb-3">Interface responsive, animations JavaScript et intégration Bootstrap pour présenter l'événement de manière claire et dynamique.</p>
                                     <div class="tech-badges" style="display: flex; flex-wrap: wrap; gap: 0.45rem">
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">HTML/CSS</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Bootstrap</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">JavaScript</span>
+                                        <span class="badge">HTML/CSS</span>
+                                        <span class="badge">Bootstrap</span>
+                                        <span class="badge">JavaScript</span>
                                     </div>
-                                    <a class="btn btn-primary mt-4 project-action" href="https://github.com/ism4il-04/Coupe_d-Afrique" target="_blank" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); border: none; border-radius: 1.5rem; padding: 0.72rem 1.5rem; font-weight: 600; box-shadow: 0 4px 15px rgba(17, 24, 39, 0.24); transition: all 0.3s ease">
-                                        <i class="bi me-2 bi-github"></i>
-                                        <span>Voir sur Github</span>
-                                    </a>
+                                    <div class="project-actions">
+                                        <a class="btn btn-primary mt-4 project-action" href="https://github.com/ism4il-04/Coupe_d-Afrique" target="_blank" rel="noopener noreferrer" aria-label="Site Web CAN Maroc 2025 — Voir sur Github">
+                                            <i class="bi me-2 bi-github"></i>
+                                            <span>Voir sur Github</span>
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
-                        <div class="col-lg-6 project-card-shell" data-category="java-systems">
-                            <div class="project-card" style="background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(20px); border-radius: 1.25rem; overflow: hidden; box-shadow: 0 10px 32px rgba(45, 55, 72, 0.09); border: 1px solid rgba(255, 255, 255, 0.72); transition: all 0.35s ease; animation: fadeInUp 0.6s ease-out 0.58s both">
+                        <div class="col-lg-6 project-card-shell" data-category="java-systems" data-reveal="true">
+                            <div class="project-card">
                                 <div class="image-container project-image-placeholder project-media project-media--logo" style="--project-media-bg: linear-gradient(135deg, #fffaf0 0%, #f8fafc 55%, #ecfeff 100%)">
                                     <img src="assets/aut2.png" alt="Automates" />
                                     <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(17, 24, 39, 0.58), rgba(30, 58, 138, 0.54)); opacity: 0; transition: opacity 0.3s ease"></div>
@@ -415,24 +406,26 @@
                                         <span class="badge" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); color: white; padding: 0.45rem 0.75rem; border-radius: 999px; font-size: 0.78rem">Algorithmique - C</span>
                                         <button class="small project-category-link" type="button" data-filter="java-systems">Java &amp; systèmes</button>
                                     </div>
-                                    <h2 class="fw-bold mb-3" style="color: #2d3748; font-size: 1.45rem; line-height: 1.25">Manipulation d'Automates Finis</h2>
-                                    <p class="mb-2" style="color: #4a5568; line-height: 1.65">Programme en C pour créer, analyser et optimiser des automates.</p>
-                                    <p class="mb-3" style="color: #5f6b7a; line-height: 1.65">Support des fichiers .dot et fonctionnalités autour de la manipulation d'automates finis dans un contexte algorithmique.</p>
+                                    <h2 class="fw-bold mb-3">Manipulation d'Automates Finis</h2>
+                                    <p class="project-summary mb-2">Programme en C pour créer, analyser et optimiser des automates.</p>
+                                    <p class="project-details mb-3">Support des fichiers .dot et fonctionnalités autour de la manipulation d'automates finis dans un contexte algorithmique.</p>
                                     <div class="tech-badges" style="display: flex; flex-wrap: wrap; gap: 0.45rem">
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">C</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Algorithms</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Automates</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Graphviz</span>
+                                        <span class="badge">C</span>
+                                        <span class="badge">Algorithms</span>
+                                        <span class="badge">Automates</span>
+                                        <span class="badge">Graphviz</span>
                                     </div>
-                                    <a class="btn btn-primary mt-4 project-action" href="https://github.com/Oumhella/Projet_THL" target="_blank" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); border: none; border-radius: 1.5rem; padding: 0.72rem 1.5rem; font-weight: 600; box-shadow: 0 4px 15px rgba(17, 24, 39, 0.24); transition: all 0.3s ease">
-                                        <i class="bi me-2 bi-github"></i>
-                                        <span>Voir sur GitHub</span>
-                                    </a>
+                                    <div class="project-actions">
+                                        <a class="btn btn-primary mt-4 project-action" href="https://github.com/Oumhella/Projet_THL" target="_blank" rel="noopener noreferrer" aria-label="Manipulation d'Automates Finis — Voir sur GitHub">
+                                            <i class="bi me-2 bi-github"></i>
+                                            <span>Voir sur GitHub</span>
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
-                        <div class="col-lg-6 project-card-shell" data-category="ml-ai">
-                            <div class="project-card" style="background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(20px); border-radius: 1.25rem; overflow: hidden; box-shadow: 0 10px 32px rgba(45, 55, 72, 0.09); border: 1px solid rgba(255, 255, 255, 0.72); transition: all 0.35s ease; animation: fadeInUp 0.6s ease-out 0.66s both">
+                        <div class="col-lg-6 project-card-shell" data-category="ml-ai" data-reveal="true">
+                            <div class="project-card">
                                 <div class="image-container project-image-placeholder project-media project-media--logo" style="--project-media-bg: linear-gradient(135deg, #f7f3ff 0%, #ffffff 52%, #eef2ff 100%)">
                                     <img src="assets/AURAFLOW.png" alt="Project Manager" />
                                     <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(17, 24, 39, 0.58), rgba(30, 58, 138, 0.54)); opacity: 0; transition: opacity 0.3s ease"></div>
@@ -442,26 +435,28 @@
                                         <span class="badge" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); color: white; padding: 0.45rem 0.75rem; border-radius: 999px; font-size: 0.78rem">Full-stack &amp; IA</span>
                                         <button class="small project-category-link" type="button" data-filter="ml-ai">ML &amp; systèmes intelligents</button>
                                     </div>
-                                    <h2 class="fw-bold mb-3" style="color: #2d3748; font-size: 1.45rem; line-height: 1.25">Project-Manager</h2>
-                                    <p class="mb-2" style="color: #4a5568; line-height: 1.65">Plateforme de gestion de projets full-stack intégrant des fonctionnalités d'analyse via l'IA.</p>
-                                    <p class="mb-3" style="color: #5f6b7a; line-height: 1.65">Backend Spring Boot, frontend React TypeScript, sécurité avec Keycloak/JWT et utilisation de Gemini API pour analyser les dépendances entre tâches et fournir des insights d'aide à la décision.</p>
+                                    <h2 class="fw-bold mb-3">Project-Manager</h2>
+                                    <p class="project-summary mb-2">Plateforme de gestion de projets full-stack intégrant des fonctionnalités d'analyse via l'IA.</p>
+                                    <p class="project-details mb-3">Backend Spring Boot, frontend React TypeScript, sécurité avec Keycloak/JWT et utilisation de Gemini API pour analyser les dépendances entre tâches et fournir des insights d'aide à la décision.</p>
                                     <div class="tech-badges" style="display: flex; flex-wrap: wrap; gap: 0.45rem">
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Spring Boot</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">ReactJS</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">TypeScript</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">PostgreSQL</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Keycloak</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Gemini API</span>
+                                        <span class="badge">Spring Boot</span>
+                                        <span class="badge">ReactJS</span>
+                                        <span class="badge">TypeScript</span>
+                                        <span class="badge">PostgreSQL</span>
+                                        <span class="badge">Keycloak</span>
+                                        <span class="badge">Gemini API</span>
                                     </div>
-                                    <a class="btn btn-primary mt-4 project-action" href="https://github.com/Oumhella/Tasks-projects-management" target="_blank" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); border: none; border-radius: 1.5rem; padding: 0.72rem 1.5rem; font-weight: 600; box-shadow: 0 4px 15px rgba(17, 24, 39, 0.24); transition: all 0.3s ease">
-                                        <i class="bi me-2 bi-github"></i>
-                                        <span>Voir sur GitHub</span>
-                                    </a>
+                                    <div class="project-actions">
+                                        <a class="btn btn-primary mt-4 project-action" href="https://github.com/Oumhella/Tasks-projects-management" target="_blank" rel="noopener noreferrer" aria-label="Project-Manager — Voir sur GitHub">
+                                            <i class="bi me-2 bi-github"></i>
+                                            <span>Voir sur GitHub</span>
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
-                        <div class="col-lg-6 project-card-shell" data-category="ml-ai">
-                            <div class="project-card" style="background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(20px); border-radius: 1.25rem; overflow: hidden; box-shadow: 0 10px 32px rgba(45, 55, 72, 0.09); border: 1px solid rgba(255, 255, 255, 0.72); transition: all 0.35s ease; animation: fadeInUp 0.6s ease-out 0.74s both">
+                        <div class="col-lg-6 project-card-shell" data-category="ml-ai" data-reveal="true">
+                            <div class="project-card">
                                 <div class="image-container project-image-placeholder project-media project-media--logo" style="--project-media-bg: linear-gradient(135deg, #fff7ed 0%, #fffbeb 48%, #ffffff 100%)">
                                     <img src="assets/souk212.png" alt="SOUK212" />
                                     <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(17, 24, 39, 0.58), rgba(30, 58, 138, 0.54)); opacity: 0; transition: opacity 0.3s ease"></div>
@@ -471,25 +466,27 @@
                                         <span class="badge" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); color: white; padding: 0.45rem 0.75rem; border-radius: 999px; font-size: 0.78rem">E-commerce intelligent</span>
                                         <button class="small project-category-link" type="button" data-filter="ml-ai">ML &amp; systèmes intelligents</button>
                                     </div>
-                                    <h2 class="fw-bold mb-3" style="color: #2d3748; font-size: 1.45rem; line-height: 1.25">SOUK212</h2>
-                                    <p class="mb-2" style="color: #4a5568; line-height: 1.65">Application web e-commerce mobile-friendly multi-coopérative avec assistance par chatbot intelligent.</p>
-                                    <p class="mb-3" style="color: #5f6b7a; line-height: 1.65">La plateforme connecte clients, coopératives et super-administrateurs pour promouvoir l'artisanat local à travers une expérience d'achat moderne, fluide et sécurisée.</p>
+                                    <h2 class="fw-bold mb-3">SOUK212</h2>
+                                    <p class="project-summary mb-2">Application web e-commerce mobile-friendly multi-coopérative avec assistance par chatbot intelligent.</p>
+                                    <p class="project-details mb-3">La plateforme connecte clients, coopératives et super-administrateurs pour promouvoir l'artisanat local à travers une expérience d'achat moderne, fluide et sécurisée.</p>
                                     <div class="tech-badges" style="display: flex; flex-wrap: wrap; gap: 0.45rem">
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">ASP.NET</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Bootstrap</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">SQL Server</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">N8N</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Chatbot</span>
+                                        <span class="badge">ASP.NET</span>
+                                        <span class="badge">Bootstrap</span>
+                                        <span class="badge">SQL Server</span>
+                                        <span class="badge">N8N</span>
+                                        <span class="badge">Chatbot</span>
                                     </div>
-                                    <a class="btn btn-primary mt-4 project-action" href="https://github.com/douae-rohand/Projet_E-commerce" target="_blank" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); border: none; border-radius: 1.5rem; padding: 0.72rem 1.5rem; font-weight: 600; box-shadow: 0 4px 15px rgba(17, 24, 39, 0.24); transition: all 0.3s ease">
-                                        <i class="bi me-2 bi-github"></i>
-                                        <span>Voir sur GitHub</span>
-                                    </a>
+                                    <div class="project-actions">
+                                        <a class="btn btn-primary mt-4 project-action" href="https://github.com/douae-rohand/Projet_E-commerce" target="_blank" rel="noopener noreferrer" aria-label="SOUK212 — Voir sur GitHub">
+                                            <i class="bi me-2 bi-github"></i>
+                                            <span>Voir sur GitHub</span>
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
-                        <div class="col-lg-6 project-card-shell" data-category="web-jee">
-                            <div class="project-card" style="background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(20px); border-radius: 1.25rem; overflow: hidden; box-shadow: 0 10px 32px rgba(45, 55, 72, 0.09); border: 1px solid rgba(255, 255, 255, 0.72); transition: all 0.35s ease; animation: fadeInUp 0.6s ease-out 0.82s both">
+                        <div class="col-lg-6 project-card-shell" data-category="web-jee" data-reveal="true">
+                            <div class="project-card">
                                 <div class="image-container project-image-placeholder project-media project-media--logo project-media--white-logo" style="--project-media-bg: linear-gradient(135deg, #111827 0%, #1e3a8a 100%)">
                                     <img src="assets/clubs.png" alt="Clubs events manager" />
                                     <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(17, 24, 39, 0.58), rgba(30, 58, 138, 0.54)); opacity: 0; transition: opacity 0.3s ease"></div>
@@ -499,23 +496,25 @@
                                         <span class="badge" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); color: white; padding: 0.45rem 0.75rem; border-radius: 999px; font-size: 0.78rem">Développement web</span>
                                         <button class="small project-category-link" type="button" data-filter="web-jee">Développement web / JEE</button>
                                     </div>
-                                    <h2 class="fw-bold mb-3" style="color: #2d3748; font-size: 1.45rem; line-height: 1.25">Clubs events manager</h2>
-                                    <p class="mb-2" style="color: #4a5568; line-height: 1.65">Application web de gestion des clubs et événements dédiée aux établissements d'enseignement supérieur.</p>
-                                    <p class="mb-3" style="color: #5f6b7a; line-height: 1.65">Espaces étudiant, club et administrateur pour gérer les membres, événements, annonces, validations, statistiques et rapports d'activité.</p>
+                                    <h2 class="fw-bold mb-3">Clubs events manager</h2>
+                                    <p class="project-summary mb-2">Application web de gestion des clubs et événements dédiée aux établissements d'enseignement supérieur.</p>
+                                    <p class="project-details mb-3">Espaces étudiant, club et administrateur pour gérer les membres, événements, annonces, validations, statistiques et rapports d'activité.</p>
                                     <div class="tech-badges" style="display: flex; flex-wrap: wrap; gap: 0.45rem">
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">PHP</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">JavaScript</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">MySQL</span>
+                                        <span class="badge">PHP</span>
+                                        <span class="badge">JavaScript</span>
+                                        <span class="badge">MySQL</span>
                                     </div>
-                                    <a class="btn btn-primary mt-4 project-action" href="https://github.com/ism4il-04/Clubs_Events_Manager" target="_blank" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); border: none; border-radius: 1.5rem; padding: 0.72rem 1.5rem; font-weight: 600; box-shadow: 0 4px 15px rgba(17, 24, 39, 0.24); transition: all 0.3s ease">
-                                        <i class="bi me-2 bi-github"></i>
-                                        <span>Voir sur GitHub</span>
-                                    </a>
+                                    <div class="project-actions">
+                                        <a class="btn btn-primary mt-4 project-action" href="https://github.com/ism4il-04/Clubs_Events_Manager" target="_blank" rel="noopener noreferrer" aria-label="Clubs events manager — Voir sur GitHub">
+                                            <i class="bi me-2 bi-github"></i>
+                                            <span>Voir sur GitHub</span>
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
-                        <div class="col-lg-6 project-card-shell" data-category="web-jee">
-                            <div class="project-card" style="background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(20px); border-radius: 1.25rem; overflow: hidden; box-shadow: 0 10px 32px rgba(45, 55, 72, 0.09); border: 1px solid rgba(255, 255, 255, 0.72); transition: all 0.35s ease; animation: fadeInUp 0.6s ease-out 0.9s both">
+                        <div class="col-lg-6 project-card-shell" data-category="web-jee" data-reveal="true">
+                            <div class="project-card">
                                 <div class="image-container project-image-placeholder project-media project-media--screenshot">
                                     <img src="assets/terrain.png" alt="Book&amp;Play" />
                                     <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(17, 24, 39, 0.58), rgba(30, 58, 138, 0.54)); opacity: 0; transition: opacity 0.3s ease"></div>
@@ -525,23 +524,25 @@
                                         <span class="badge" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); color: white; padding: 0.45rem 0.75rem; border-radius: 999px; font-size: 0.78rem">Développement web</span>
                                         <button class="small project-category-link" type="button" data-filter="web-jee">Développement web / JEE</button>
                                     </div>
-                                    <h2 class="fw-bold mb-3" style="color: #2d3748; font-size: 1.45rem; line-height: 1.25">Book&amp;Play</h2>
-                                    <p class="mb-2" style="color: #4a5568; line-height: 1.65">Application web complète de gestion de terrains sportifs, réservations et tournois.</p>
-                                    <p class="mb-3" style="color: #5f6b7a; line-height: 1.65">Gestion de trois niveaux d'accès : utilisateurs, gestionnaires et administrateurs, avec réservations, notifications, messagerie, permissions et analyses statistiques.</p>
+                                    <h2 class="fw-bold mb-3">Book&amp;Play</h2>
+                                    <p class="project-summary mb-2">Application web complète de gestion de terrains sportifs, réservations et tournois.</p>
+                                    <p class="project-details mb-3">Gestion de trois niveaux d'accès : utilisateurs, gestionnaires et administrateurs, avec réservations, notifications, messagerie, permissions et analyses statistiques.</p>
                                     <div class="tech-badges" style="display: flex; flex-wrap: wrap; gap: 0.45rem">
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">PHP</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">JavaScript</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">MySQL</span>
+                                        <span class="badge">PHP</span>
+                                        <span class="badge">JavaScript</span>
+                                        <span class="badge">MySQL</span>
                                     </div>
-                                    <a class="btn btn-primary mt-4 project-action" href="https://github.com/Oumhella/Book-Play" target="_blank" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); border: none; border-radius: 1.5rem; padding: 0.72rem 1.5rem; font-weight: 600; box-shadow: 0 4px 15px rgba(17, 24, 39, 0.24); transition: all 0.3s ease">
-                                        <i class="bi me-2 bi-github"></i>
-                                        <span>Voir sur GitHub</span>
-                                    </a>
+                                    <div class="project-actions">
+                                        <a class="btn btn-primary mt-4 project-action" href="https://github.com/Oumhella/Book-Play" target="_blank" rel="noopener noreferrer" aria-label="Book&amp;Play — Voir sur GitHub">
+                                            <i class="bi me-2 bi-github"></i>
+                                            <span>Voir sur GitHub</span>
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
-                        <div class="col-lg-6 project-card-shell" data-category="web-jee">
-                            <div class="project-card" style="background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(20px); border-radius: 1.25rem; overflow: hidden; box-shadow: 0 10px 32px rgba(45, 55, 72, 0.09); border: 1px solid rgba(255, 255, 255, 0.72); transition: all 0.35s ease; animation: fadeInUp 0.6s ease-out 0.98s both">
+                        <div class="col-lg-6 project-card-shell" data-category="web-jee" data-reveal="true">
+                            <div class="project-card">
                                 <div class="image-container project-image-placeholder project-media project-media--screenshot">
                                     <img src="assets/univ4.png" alt="UniServices" />
                                     <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(17, 24, 39, 0.58), rgba(30, 58, 138, 0.54)); opacity: 0; transition: opacity 0.3s ease"></div>
@@ -551,23 +552,25 @@
                                         <span class="badge" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); color: white; padding: 0.45rem 0.75rem; border-radius: 999px; font-size: 0.78rem">Développement web</span>
                                         <button class="small project-category-link" type="button" data-filter="web-jee">Développement web / JEE</button>
                                     </div>
-                                    <h2 class="fw-bold mb-3" style="color: #2d3748; font-size: 1.45rem; line-height: 1.25">UniServices</h2>
-                                    <p class="mb-2" style="color: #4a5568; line-height: 1.65">Plateforme de gestion des documents administratifs des étudiants.</p>
-                                    <p class="mb-3" style="color: #5f6b7a; line-height: 1.65">Soumission des demandes, suivi de l'état d'avancement, réclamations, espace administrateur, validation finale et notification automatique par courrier électronique.</p>
+                                    <h2 class="fw-bold mb-3">UniServices</h2>
+                                    <p class="project-summary mb-2">Plateforme de gestion des documents administratifs des étudiants.</p>
+                                    <p class="project-details mb-3">Soumission des demandes, suivi de l'état d'avancement, réclamations, espace administrateur, validation finale et notification automatique par courrier électronique.</p>
                                     <div class="tech-badges" style="display: flex; flex-wrap: wrap; gap: 0.45rem">
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Laravel</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">ReactJS</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">MySQL</span>
+                                        <span class="badge">Laravel</span>
+                                        <span class="badge">ReactJS</span>
+                                        <span class="badge">MySQL</span>
                                     </div>
-                                    <a class="btn btn-primary mt-4 project-action" href="https://github.com/AmineElBiydi/Gestion_document_univ" target="_blank" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); border: none; border-radius: 1.5rem; padding: 0.72rem 1.5rem; font-weight: 600; box-shadow: 0 4px 15px rgba(17, 24, 39, 0.24); transition: all 0.3s ease">
-                                        <i class="bi me-2 bi-github"></i>
-                                        <span>Voir sur GitHub</span>
-                                    </a>
+                                    <div class="project-actions">
+                                        <a class="btn btn-primary mt-4 project-action" href="https://github.com/AmineElBiydi/Gestion_document_univ" target="_blank" rel="noopener noreferrer" aria-label="UniServices — Voir sur GitHub">
+                                            <i class="bi me-2 bi-github"></i>
+                                            <span>Voir sur GitHub</span>
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
-                        <div class="col-lg-6 project-card-shell" data-category="ml-ai">
-                            <div class="project-card" style="background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(20px); border-radius: 1.25rem; overflow: hidden; box-shadow: 0 10px 32px rgba(45, 55, 72, 0.09); border: 1px solid rgba(255, 255, 255, 0.72); transition: all 0.35s ease; animation: fadeInUp 0.6s ease-out 1.06s both">
+                        <div class="col-lg-6 project-card-shell" data-category="ml-ai" data-reveal="true">
+                            <div class="project-card">
                                 <div class="image-container project-image-placeholder project-media project-media--logo" style="--project-media-bg: linear-gradient(135deg, #f8fafc 0%, #e0f2fe 55%, #ffffff 100%)">
                                     <img src="assets/ml.png" alt="GitHub Repository Activity Classifier" />
                                     <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(17, 24, 39, 0.58), rgba(30, 58, 138, 0.54)); opacity: 0; transition: opacity 0.3s ease"></div>
@@ -577,25 +580,27 @@
                                         <span class="badge" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); color: white; padding: 0.45rem 0.75rem; border-radius: 999px; font-size: 0.78rem">ENSATÉ - Machine learning</span>
                                         <button class="small project-category-link" type="button" data-filter="ml-ai">ML &amp; systèmes intelligents</button>
                                     </div>
-                                    <h2 class="fw-bold mb-3" style="color: #2d3748; font-size: 1.45rem; line-height: 1.25">GitHub Repository Activity Classifier</h2>
-                                    <p class="mb-2" style="color: #4a5568; line-height: 1.65">Développement d'un modèle de classification supervisée binaire visant à prédire l'inactivité d'un dépôt GitHub, définie par une absence de push pendant plus de 180 jours.</p>
-                                    <p class="mb-3" style="color: #5f6b7a; line-height: 1.65">Le projet exploite des métadonnées publiques pour aider à identifier les bibliothèques open source potentiellement abandonnées et réduire les risques liés à leur utilisation en production.</p>
+                                    <h2 class="fw-bold mb-3">GitHub Repository Activity Classifier</h2>
+                                    <p class="project-summary mb-2">Développement d'un modèle de classification supervisée binaire visant à prédire l'inactivité d'un dépôt GitHub, définie par une absence de push pendant plus de 180 jours.</p>
+                                    <p class="project-details mb-3">Le projet exploite des métadonnées publiques pour aider à identifier les bibliothèques open source potentiellement abandonnées et réduire les risques liés à leur utilisation en production.</p>
                                     <div class="tech-badges" style="display: flex; flex-wrap: wrap; gap: 0.45rem">
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Python</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Machine Learning</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Classification</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">GitHub API</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Data preprocessing</span>
+                                        <span class="badge">Python</span>
+                                        <span class="badge">Machine Learning</span>
+                                        <span class="badge">Classification</span>
+                                        <span class="badge">GitHub API</span>
+                                        <span class="badge">Data preprocessing</span>
                                     </div>
-                                    <a class="btn btn-primary mt-4 project-action" href="https://github.com/ism4il-04/github-repo-activity-classifier" target="_blank" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); border: none; border-radius: 1.5rem; padding: 0.72rem 1.5rem; font-weight: 600; box-shadow: 0 4px 15px rgba(17, 24, 39, 0.24); transition: all 0.3s ease">
-                                        <i class="bi me-2 bi-github"></i>
-                                        <span>Voir sur GitHub</span>
-                                    </a>
+                                    <div class="project-actions">
+                                        <a class="btn btn-primary mt-4 project-action" href="https://github.com/ism4il-04/github-repo-activity-classifier" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository Activity Classifier — Voir sur GitHub">
+                                            <i class="bi me-2 bi-github"></i>
+                                            <span>Voir sur GitHub</span>
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
-                        <div class="col-lg-6 project-card-shell" data-category="web-jee">
-                            <div class="project-card" style="background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(20px); border-radius: 1.25rem; overflow: hidden; box-shadow: 0 10px 32px rgba(45, 55, 72, 0.09); border: 1px solid rgba(255, 255, 255, 0.72); transition: all 0.35s ease; animation: fadeInUp 0.6s ease-out 1.1400000000000001s both">
+                        <div class="col-lg-6 project-card-shell" data-category="web-jee" data-reveal="true">
+                            <div class="project-card">
                                 <div class="image-container project-image-placeholder project-media project-media--screenshot">
                                     <img src="assets/spawnta.png" alt="Spawnta" />
                                     <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(17, 24, 39, 0.58), rgba(30, 58, 138, 0.54)); opacity: 0; transition: opacity 0.3s ease"></div>
@@ -605,26 +610,28 @@
                                         <span class="badge" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); color: white; padding: 0.45rem 0.75rem; border-radius: 999px; font-size: 0.78rem">ENSATÉ - JEE</span>
                                         <button class="small project-category-link" type="button" data-filter="web-jee">Développement web / JEE</button>
                                     </div>
-                                    <h2 class="fw-bold mb-3" style="color: #2d3748; font-size: 1.45rem; line-height: 1.25">Spawnta</h2>
-                                    <p class="mb-2" style="color: #4a5568; line-height: 1.65">Plateforme intelligente de mise en relation pour voyages et activités, pensée comme une expérience sociale moderne autour des sorties, groupes et centres d'intérêt.</p>
-                                    <p class="mb-3" style="color: #5f6b7a; line-height: 1.65">Développement avec Spring Boot et Angular, communication temps réel via Kafka et WebSocket, intégration d'un moteur intelligent de matching entre utilisateurs, puis déploiement avec Docker et Kubernetes.</p>
+                                    <h2 class="fw-bold mb-3">Spawnta</h2>
+                                    <p class="project-summary mb-2">Plateforme intelligente de mise en relation pour voyages et activités, pensée comme une expérience sociale moderne autour des sorties, groupes et centres d'intérêt.</p>
+                                    <p class="project-details mb-3">Développement avec Spring Boot et Angular, communication temps réel via Kafka et WebSocket, intégration d'un moteur intelligent de matching entre utilisateurs, puis déploiement avec Docker et Kubernetes.</p>
                                     <div class="tech-badges" style="display: flex; flex-wrap: wrap; gap: 0.45rem">
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Spring Boot</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Angular</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Kafka</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">WebSocket</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Docker</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Kubernetes</span>
+                                        <span class="badge">Spring Boot</span>
+                                        <span class="badge">Angular</span>
+                                        <span class="badge">Kafka</span>
+                                        <span class="badge">WebSocket</span>
+                                        <span class="badge">Docker</span>
+                                        <span class="badge">Kubernetes</span>
                                     </div>
-                                    <a class="btn btn-primary mt-4 project-action" href="https://github.com/ism4il-04/spawnta" target="_blank" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); border: none; border-radius: 1.5rem; padding: 0.72rem 1.5rem; font-weight: 600; box-shadow: 0 4px 15px rgba(17, 24, 39, 0.24); transition: all 0.3s ease">
-                                        <i class="bi me-2 bi-github"></i>
-                                        <span>Voir sur GitHub</span>
-                                    </a>
+                                    <div class="project-actions">
+                                        <a class="btn btn-primary mt-4 project-action" href="https://github.com/ism4il-04/spawnta" target="_blank" rel="noopener noreferrer" aria-label="Spawnta — Voir sur GitHub">
+                                            <i class="bi me-2 bi-github"></i>
+                                            <span>Voir sur GitHub</span>
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
-                        <div class="col-lg-6 project-card-shell" data-category="microservices">
-                            <div class="project-card" style="background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(20px); border-radius: 1.25rem; overflow: hidden; box-shadow: 0 10px 32px rgba(45, 55, 72, 0.09); border: 1px solid rgba(255, 255, 255, 0.72); transition: all 0.35s ease; animation: fadeInUp 0.6s ease-out 1.2200000000000002s both">
+                        <div class="col-lg-6 project-card-shell" data-category="microservices" data-reveal="true">
+                            <div class="project-card">
                                 <div class="image-container project-image-placeholder project-media project-media--logo" style="--project-media-bg: linear-gradient(135deg, #ecfeff 0%, #ffffff 48%, #f0fdf4 100%)">
                                     <img src="assets/sgitu.png" alt="Architecture microservices de gestion des transports urbains" />
                                     <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(17, 24, 39, 0.58), rgba(30, 58, 138, 0.54)); opacity: 0; transition: opacity 0.3s ease"></div>
@@ -634,26 +641,28 @@
                                         <span class="badge" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); color: white; padding: 0.45rem 0.75rem; border-radius: 999px; font-size: 0.78rem">ENSATÉ - Microservices</span>
                                         <button class="small project-category-link" type="button" data-filter="microservices">Microservices</button>
                                     </div>
-                                    <h2 class="fw-bold mb-3" style="color: #2d3748; font-size: 1.45rem; line-height: 1.25">Architecture microservices de gestion des transports urbains</h2>
-                                    <p class="mb-2" style="color: #4a5568; line-height: 1.65">Architecture composée de 10 services pour la gestion des transports urbains, avec un travail centré sur l'identité, les comptes et la sécurité applicative.</p>
-                                    <p class="mb-3" style="color: #5f6b7a; line-height: 1.65">Responsable du microservice de gestion des utilisateurs : conception d'un Identity Provider centralisé avec Spring Boot 4, source de vérité unique pour comptes, profils et rôles. Mise en place des tokens JWT, d'une API REST sécurisée avec Spring Security, de la conteneurisation Docker et coordination des contrats d'API avec 9 équipes dépendantes.</p>
+                                    <h2 class="fw-bold mb-3">Architecture microservices de gestion des transports urbains</h2>
+                                    <p class="project-summary mb-2">Architecture composée de 10 services pour la gestion des transports urbains, avec un travail centré sur l'identité, les comptes et la sécurité applicative.</p>
+                                    <p class="project-details mb-3">Responsable du microservice de gestion des utilisateurs : conception d'un Identity Provider centralisé avec Spring Boot 4, source de vérité unique pour comptes, profils et rôles. Mise en place des tokens JWT, d'une API REST sécurisée avec Spring Security, de la conteneurisation Docker et coordination des contrats d'API avec 9 équipes dépendantes.</p>
                                     <div class="tech-badges" style="display: flex; flex-wrap: wrap; gap: 0.45rem">
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Spring Boot 4</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Spring Security</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">JWT</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">REST API</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Docker</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">API contracts</span>
+                                        <span class="badge">Spring Boot 4</span>
+                                        <span class="badge">Spring Security</span>
+                                        <span class="badge">JWT</span>
+                                        <span class="badge">REST API</span>
+                                        <span class="badge">Docker</span>
+                                        <span class="badge">API contracts</span>
                                     </div>
-                                    <a class="btn btn-primary mt-4 project-action" href="https://github.com/Oumhella/SGITU-Microservices-Users-management-" target="_blank" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); border: none; border-radius: 1.5rem; padding: 0.72rem 1.5rem; font-weight: 600; box-shadow: 0 4px 15px rgba(17, 24, 39, 0.24); transition: all 0.3s ease">
-                                        <i class="bi me-2 bi-github"></i>
-                                        <span>Voir sur GitHub</span>
-                                    </a>
+                                    <div class="project-actions">
+                                        <a class="btn btn-primary mt-4 project-action" href="https://github.com/Oumhella/SGITU-Microservices-Users-management-" target="_blank" rel="noopener noreferrer" aria-label="Architecture microservices de gestion des transports urbains — Voir sur GitHub">
+                                            <i class="bi me-2 bi-github"></i>
+                                            <span>Voir sur GitHub</span>
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
-                        <div class="col-lg-6 project-card-shell" data-category="security">
-                            <div class="project-card" style="background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(20px); border-radius: 1.25rem; overflow: hidden; box-shadow: 0 10px 32px rgba(45, 55, 72, 0.09); border: 1px solid rgba(255, 255, 255, 0.72); transition: all 0.35s ease; animation: fadeInUp 0.6s ease-out 1.3s both">
+                        <div class="col-lg-6 project-card-shell" data-category="security" data-reveal="true">
+                            <div class="project-card">
                                 <div class="image-container project-image-placeholder project-media project-media--screenshot">
                                     <img src="assets/chriOnline.png" alt="ChriOnline" />
                                     <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(17, 24, 39, 0.58), rgba(30, 58, 138, 0.54)); opacity: 0; transition: opacity 0.3s ease"></div>
@@ -663,28 +672,30 @@
                                         <span class="badge" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); color: white; padding: 0.45rem 0.75rem; border-radius: 999px; font-size: 0.78rem">ENSATÉ - Sécurité informatique</span>
                                         <button class="small project-category-link" type="button" data-filter="security">Sécurité</button>
                                     </div>
-                                    <h2 class="fw-bold mb-3" style="color: #2d3748; font-size: 1.45rem; line-height: 1.25">ChriOnline</h2>
-                                    <p class="mb-2" style="color: #4a5568; line-height: 1.65">Plateforme e-commerce client-serveur hautement sécurisée, construite autour d'une architecture de défense en profondeur.</p>
-                                    <p class="mb-3" style="color: #5f6b7a; line-height: 1.65">Conception d'une application JavaFX avec Sockets, intégration de HashiCorp Vault pour les secrets et certificats dynamiques, sécurisation via mTLS et AES-256, développement d'un IDS/IPS maison anti-spoofing et anti-bruteforce, MFA avec OTP, RSA et TOTP, ainsi qu'un contrôle d'accès strict RBAC.</p>
+                                    <h2 class="fw-bold mb-3">ChriOnline</h2>
+                                    <p class="project-summary mb-2">Plateforme e-commerce client-serveur hautement sécurisée, construite autour d'une architecture de défense en profondeur.</p>
+                                    <p class="project-details mb-3">Conception d'une application JavaFX avec Sockets, intégration de HashiCorp Vault pour les secrets et certificats dynamiques, sécurisation via mTLS et AES-256, développement d'un IDS/IPS maison anti-spoofing et anti-bruteforce, MFA avec OTP, RSA et TOTP, ainsi qu'un contrôle d'accès strict RBAC.</p>
                                     <div class="tech-badges" style="display: flex; flex-wrap: wrap; gap: 0.45rem">
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">JavaFX</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Sockets</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">HashiCorp Vault</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">mTLS</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">AES-256</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">IDS/IPS</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">MFA</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">RBAC</span>
+                                        <span class="badge">JavaFX</span>
+                                        <span class="badge">Sockets</span>
+                                        <span class="badge">HashiCorp Vault</span>
+                                        <span class="badge">mTLS</span>
+                                        <span class="badge">AES-256</span>
+                                        <span class="badge">IDS/IPS</span>
+                                        <span class="badge">MFA</span>
+                                        <span class="badge">RBAC</span>
                                     </div>
-                                    <a class="btn btn-primary mt-4 project-action" href="https://github.com/Oumhella/ChriOnline-Client-Server-App" target="_blank" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); border: none; border-radius: 1.5rem; padding: 0.72rem 1.5rem; font-weight: 600; box-shadow: 0 4px 15px rgba(17, 24, 39, 0.24); transition: all 0.3s ease">
-                                        <i class="bi me-2 bi-github"></i>
-                                        <span>Voir sur GitHub</span>
-                                    </a>
+                                    <div class="project-actions">
+                                        <a class="btn btn-primary mt-4 project-action" href="https://github.com/Oumhella/ChriOnline-Client-Server-App" target="_blank" rel="noopener noreferrer" aria-label="ChriOnline — Voir sur GitHub">
+                                            <i class="bi me-2 bi-github"></i>
+                                            <span>Voir sur GitHub</span>
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
-                        <div class="col-lg-6 project-card-shell" data-category="mobile">
-                            <div class="project-card" style="background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(20px); border-radius: 1.25rem; overflow: hidden; box-shadow: 0 10px 32px rgba(45, 55, 72, 0.09); border: 1px solid rgba(255, 255, 255, 0.72); transition: all 0.35s ease; animation: fadeInUp 0.6s ease-out 1.3800000000000001s both">
+                        <div class="col-lg-6 project-card-shell" data-category="mobile" data-reveal="true">
+                            <div class="project-card">
                                 <div class="image-container project-image-placeholder project-media project-media--screenshot">
                                     <img src="assets/medico.jpeg" alt="Application mobile Medico" />
                                     <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(17, 24, 39, 0.58), rgba(30, 58, 138, 0.54)); opacity: 0; transition: opacity 0.3s ease"></div>
@@ -694,21 +705,23 @@
                                         <span class="badge" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); color: white; padding: 0.45rem 0.75rem; border-radius: 999px; font-size: 0.78rem">ENSATÉ - Développement mobile</span>
                                         <button class="small project-category-link" type="button" data-filter="mobile">Mobile</button>
                                     </div>
-                                    <h2 class="fw-bold mb-3" style="color: #2d3748; font-size: 1.45rem; line-height: 1.25">Application mobile Medico</h2>
-                                    <p class="mb-2" style="color: #4a5568; line-height: 1.65">Application mobile de gestion des consultations médicales développée avec Flutter et Firebase, destinée à fluidifier l'organisation entre secrétariat, patients et rendez-vous.</p>
-                                    <p class="mb-3" style="color: #5f6b7a; line-height: 1.65">Contribution à la conception et au développement de l'espace secrétaire : gestion du planning médical, création et suivi des réservations, organisation des rendez-vous, consultation des disponibilités et synchronisation des données avec Firebase. L'objectif était de rendre le parcours administratif plus rapide, clair et fiable pour le personnel médical.</p>
+                                    <h2 class="fw-bold mb-3">Application mobile Medico</h2>
+                                    <p class="project-summary mb-2">Application mobile de gestion des consultations médicales développée avec Flutter et Firebase, destinée à fluidifier l'organisation entre secrétariat, patients et rendez-vous.</p>
+                                    <p class="project-details mb-3">Contribution à la conception et au développement de l'espace secrétaire : gestion du planning médical, création et suivi des réservations, organisation des rendez-vous, consultation des disponibilités et synchronisation des données avec Firebase. L'objectif était de rendre le parcours administratif plus rapide, clair et fiable pour le personnel médical.</p>
                                     <div class="tech-badges" style="display: flex; flex-wrap: wrap; gap: 0.45rem">
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Flutter</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Firebase</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Mobile UI</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Planning</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Réservations</span>
-                                        <span class="badge" style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem">Rendez-vous</span>
+                                        <span class="badge">Flutter</span>
+                                        <span class="badge">Firebase</span>
+                                        <span class="badge">Mobile UI</span>
+                                        <span class="badge">Planning</span>
+                                        <span class="badge">Réservations</span>
+                                        <span class="badge">Rendez-vous</span>
                                     </div>
-                                    <a class="btn btn-primary mt-4 project-action" href="https://github.com/Oumhella/e-rendezvous-medecin" target="_blank" style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); border: none; border-radius: 1.5rem; padding: 0.72rem 1.5rem; font-weight: 600; box-shadow: 0 4px 15px rgba(17, 24, 39, 0.24); transition: all 0.3s ease">
-                                        <i class="bi me-2 bi-github"></i>
-                                        <span>Voir sur GitHub</span>
-                                    </a>
+                                    <div class="project-actions">
+                                        <a class="btn btn-primary mt-4 project-action" href="https://github.com/Oumhella/e-rendezvous-medecin" target="_blank" rel="noopener noreferrer" aria-label="Application mobile Medico — Voir sur GitHub">
+                                            <i class="bi me-2 bi-github"></i>
+                                            <span>Voir sur GitHub</span>
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>

@@ -1,5 +1,5 @@
 doctype html
-html(lang="en")
+html(lang="fr")
   head
     meta(charset="utf-8")
     meta(name="viewport", content="width=device-width, initial-scale=1, shrink-to-fit=no")
@@ -12,158 +12,7 @@ html(lang="en")
     link(href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100;200;300;400;500;600;700;800;900&display=swap", rel="stylesheet")
     link(href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css", rel="stylesheet")
     link(href="css/styles.css", rel="stylesheet")
-    style.
-      @keyframes fadeInDown {
-        from { opacity: 0; transform: translateY(-30px); }
-        to { opacity: 1; transform: translateY(0); }
-      }
-      @keyframes fadeInUp {
-        from { opacity: 0; transform: translateY(30px); }
-        to { opacity: 1; transform: translateY(0); }
-      }
-      html { scroll-behavior: smooth; }
-      .project-card:hover {
-        transform: translateY(-8px);
-        box-shadow: 0 20px 55px rgba(45, 55, 72, 0.16) !important;
-      }
-      .project-grid {
-        align-items: flex-start;
-      }
-      .project-card {
-        height: auto;
-      }
-      .project-content {
-        padding: clamp(1.25rem, 3vw, 2rem);
-      }
-      .project-card:hover .overlay {
-        opacity: 1;
-      }
-      .project-card:hover .project-media img {
-        transform: scale(1.035);
-      }
-      .project-filter-nav a:hover {
-        transform: translateY(-2px);
-        box-shadow: 0 8px 18px rgba(30, 58, 138, 0.16);
-      }
-      .project-filter-list {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 0.55rem;
-        overflow: visible;
-      }
-      .project-filter-btn {
-        flex: 0 0 auto;
-        background: #ffffff;
-        color: #2d3748;
-        border: 1px solid rgba(45, 55, 72, 0.14);
-        border-radius: 999px;
-        padding: 0.55rem 1rem;
-        font-weight: 700;
-        transition: all 0.2s ease;
-        white-space: nowrap;
-      }
-      .project-filter-btn:hover {
-        transform: translateY(-2px);
-        box-shadow: 0 8px 18px rgba(30, 58, 138, 0.16);
-      }
-      .project-filter-btn.is-active {
-        background: linear-gradient(135deg, #111827 0%, #1e3a8a 58%, #38bdf8 100%);
-        color: #ffffff;
-        border-color: transparent;
-      }
-      .project-card-shell.is-hidden {
-        display: none;
-      }
-      .project-category-link {
-        appearance: none;
-        background: none;
-        border: 0;
-        color: #1e3a8a;
-        font: inherit;
-        font-weight: 700;
-        padding: 0;
-      }
-      .project-image-placeholder {
-        background: linear-gradient(135deg, #e0e7ff 0%, #f8fafc 50%, #f0fdfa 100%);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-      }
-      .project-media {
-        position: relative;
-        aspect-ratio: 16 / 9;
-        min-height: 0;
-        overflow: hidden;
-      }
-      .project-media img {
-        display: block;
-        width: 100%;
-        height: 100%;
-        transition: transform 0.4s ease;
-      }
-      .project-media--logo {
-        background: var(--project-media-bg, linear-gradient(135deg, #ffffff 0%, #f7fafc 100%));
-      }
-      .project-media--logo img {
-        object-fit: contain;
-        padding: clamp(0.65rem, 2.4vw, 1.4rem);
-        filter: drop-shadow(0 12px 20px rgba(15, 23, 42, 0.16));
-      }
-      .project-media--logo.project-media--white-logo img {
-        filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.2));
-      }
-      .project-media--screenshot img {
-        object-fit: cover;
-        padding: 0;
-        background: #f8fafc;
-      }
-      .project-action {
-        width: fit-content;
-        max-width: 100%;
-      }
-      .tech-badges .badge {
-        white-space: normal;
-        text-align: left;
-      }
-      @media (max-width: 991.98px) {
-        .project-filter-nav {
-          position: static !important;
-        }
-        .project-card:hover {
-          transform: none;
-        }
-      }
-      @media (max-width: 575.98px) {
-        section.py-5 {
-          padding-top: 2rem !important;
-          padding-bottom: 2rem !important;
-        }
-        .project-filter-nav {
-          border-radius: 0.85rem !important;
-          padding: 0.65rem !important;
-        }
-        .project-filter-btn {
-          flex: 1 1 calc(50% - 0.55rem);
-          min-width: 0;
-          padding-inline: 0.7rem !important;
-          white-space: normal;
-        }
-        .project-content {
-          padding: 1.1rem;
-        }
-        .project-media {
-          aspect-ratio: 4 / 3;
-        }
-        .project-media--logo img {
-          padding: 0.8rem;
-        }
-        .project-action {
-          width: 100%;
-          text-align: center;
-        }
-      }
-  body.d-flex.flex-column.h-100.bg-light
+  body.d-flex.flex-column.h-100.bg-light.projects-page(data-theme="dark")
     main.flex-shrink-0
       // Navigation
       nav.navbar.navbar-expand-lg.navbar-light.py-3(style="background: #0b1220; box-shadow: 0 10px 30px rgba(5,9,20,0.16); border-radius: 0; transition: background 0.3s;")
@@ -201,6 +50,53 @@ html(lang="en")
             ];
             const projects = [
               {
+                title: 'IntelliOps — Plateforme e-commerce cloud-native',
+                meta: 'STECHIT · Stage Full-Stack & DevSecOps · 2026',
+                category: 'microservices',
+                summary: 'Plateforme d’opérations e-commerce composée de 14 microservices, conçue pour orchestrer commandes, stocks, livraisons, notifications et intégrations marchandes.',
+                details: 'Développement en Java / Spring Boot et Angular avec PostgreSQL et Kafka. Déploiement Kubernetes piloté par Argo CD, pipelines CI/CD avec Trivy et Gitleaks, secrets gérés par Vault, intégrations Shopify / WooCommerce et service analytique conversationnel propulsé par LLM.',
+                tags: ['Spring Boot', 'Angular', 'Kafka', 'Kubernetes', 'Argo CD', 'DevSecOps', 'MCP', 'LLM'],
+                icon: 'bi-diagram-3',
+                image: 'assets/logo.jfif',
+                imageMode: 'logo',
+                imageAlt: 'Architecture IntelliOps',
+                link: 'https://github.com/Oumhella/IntelliOps-Platform',
+                links: [
+                  { url: 'https://github.com/Oumhella/IntelliOps-Platform', label: 'Code source', icon: 'bi-code-slash' },
+                  { url: 'https://github.com/Oumhella/IntelliOps-GitOps', label: 'Déploiement GitOps', icon: 'bi-cloud-arrow-up' }
+                ],
+                linkLabel: 'Déploiement GitOps',
+                linkIcon: 'bi-github'
+              },
+              {
+                title: 'SmartDocs — Assistant documentaire RAG',
+                meta: 'Projet personnel · IA générative · 2026',
+                category: 'ml-ai',
+                summary: 'Assistant qui transforme des documents PDF, TXT et Markdown en réponses contextualisées, sourcées et consultables.',
+                details: 'Pipeline RAG avec Python, Sentence Transformers et ChromaDB, API FastAPI intégrant Groq, citations avec filtrage par pertinence, interface Streamlit avec authentification Clerk et évaluation de la recherche via Hit Rate@K et MRR.',
+                tags: ['Python', 'FastAPI', 'RAG', 'ChromaDB', 'Groq', 'Streamlit', 'Docker'],
+                icon: 'bi-file-earmark-richtext',
+                imageLabel: 'SMARTDOCS / RAG ENGINE',
+                image: 'assets/rag.png',
+                link: 'https://github.com/Oumhella/smartdocs-rag',
+                linkLabel: 'Voir mes dépôts',
+                linkIcon: 'bi-github'
+              },
+              {
+                title: 'Maroc Smart Health Nation',
+                meta: 'ENSA Tétouan · Urbanisation SI · 2026–2027',
+                category: 'microservices',
+                summary: 'Écosystème de veille sanitaire qui relie pharmacies, alertes publiques et services d’information multilingues.',
+                details: 'Conçu deux microservices — Pharmacy Sentinel Network et Multilingual Citizen Layer — avec détection d’anomalies par province, alertes en arabe, darija, amazigh et français, et chatbot LLM pour expliquer les signaux. Modélisation BPMN et déploiement sur Proxmox.',
+                tags: ['Microservices', 'BPMN', 'LLM', 'Multilingue', 'Proxmox'],
+                icon: 'bi-heart-pulse',
+                image: 'assets/MSI.png',
+                imageLabel: 'HEALTH / SIGNAL NETWORK',
+                link: 'https://github.com/alaaaa-ae/Smart-Health-Nation-Microservices',
+                linkLabel: 'Voir mes dépôts',
+                linkIcon: 'bi-github'
+              },
+              {
                 title: 'Environnement de développement web avec Docker sous Linux',
                 meta: 'DevOps - Projet e-commerce',
                 category: 'devops-cloud',
@@ -225,10 +121,8 @@ html(lang="en")
                 icon: 'bi-building',
                 image: 'assets/image.png',
                 imageMode: 'screenshot',
-                imageAlt: 'Hotel Management',
-                link: 'https://github.com/Oumhella',
-                linkLabel: 'Voir sur GitHub',
-                linkIcon: 'bi-github'
+                imageAlt: 'Hotel Management'
+        
               },
               {
                 title: 'VerdeNet',
@@ -464,10 +358,27 @@ html(lang="en")
               }
             ];
 
-          .text-center.mb-4(style="animation: fadeInDown 0.8s ease-out;")
+          section.project-orbit.mb-5(aria-label="Projets à la une")
+            .project-orbit-heading
+              span.project-orbit-kicker SELECTED WORK / 01—03
+              span.project-orbit-hint Le flux continue · survolez pour suspendre
+            .project-orbit-viewport
+              .project-orbit-track
+                each project in projects.slice(0, 3).concat(projects.slice(0, 3))
+                  a.project-orbit-card(href=project.link, target="_blank", rel="noopener noreferrer")
+                    span.project-orbit-index= String(projects.indexOf(project) + 1).padStart(2, '0')
+                    span.project-orbit-category= project.meta
+                    strong= project.title
+                    span.project-orbit-arrow(aria-hidden="true")
+                      if project.links
+                        | CODE + GITOPS ↗
+                      else
+                        | EXPLORE ↗
+
+          .text-center.mb-5.project-index-heading
             h1.display-4.fw-bolder.mb-3
-              span.gradient-text(style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 58%, #38bdf8 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;") Mes Projets
-            p.lead(style="color: #4a5568; max-width: 760px; margin: 0 auto;") Une sélection de projets académiques et techniques en IA, systèmes intelligents, sécurité, web, microservices et mobile.
+              span.gradient-text Mes Projets
+            p.lead Une sélection façonnée entre ingénierie logicielle, plateformes distribuées et intelligence artificielle.
 
           .project-filter-nav.mb-4(style="position: sticky; top: 0.75rem; z-index: 5; background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(16px); border: 1px solid rgba(30, 58, 138, 0.16); border-radius: 1rem; padding: 0.85rem; box-shadow: 0 10px 30px rgba(17, 24, 39, 0.08);")
             .project-filter-list(role="list", aria-label="Filtrer les projets")
@@ -483,8 +394,9 @@ html(lang="en")
           #all-projects.row.g-4.project-grid
             each project, index in projects
               - const projectCategory = categories.find((category) => category.id === project.category)
-              .col-lg-6.project-card-shell(data-category=project.category)
-                .project-card(style=`background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(20px); border-radius: 1.25rem; overflow: hidden; box-shadow: 0 10px 32px rgba(45, 55, 72, 0.09); border: 1px solid rgba(255, 255, 255, 0.72); transition: all 0.35s ease; animation: fadeInUp 0.6s ease-out ${0.1 + index * 0.08}s both;`)
+              - const projectLinks = project.links || [{ url: project.link, label: project.linkLabel || 'Voir sur GitHub', icon: project.linkIcon || 'bi-github' }]
+              .col-lg-6.project-card-shell(data-category=project.category, data-reveal="true")
+                .project-card
                   .image-container.project-image-placeholder.project-media(class=[project.imageMode === 'screenshot' ? 'project-media--screenshot' : 'project-media--logo', project.logoTone === 'light' ? 'project-media--white-logo' : ''], style=project.mediaBg ? `--project-media-bg: ${project.mediaBg};` : null)
                     if project.image
                       img(src=project.image, alt=project.imageAlt || project.title)
@@ -497,15 +409,17 @@ html(lang="en")
                     .d-flex.flex-wrap.align-items-center.gap-2.mb-3
                       span.badge(style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); color: white; padding: 0.45rem 0.75rem; border-radius: 999px; font-size: 0.78rem;")= project.meta
                       button.small.project-category-link(type="button", data-filter=project.category)= projectCategory ? projectCategory.label : 'Voir la catégorie'
-                    h2.fw-bold.mb-3(style="color: #2d3748; font-size: 1.45rem; line-height: 1.25;")= project.title
-                    p.mb-2(style="color: #4a5568; line-height: 1.65;")= project.summary
-                    p.mb-3(style="color: #5f6b7a; line-height: 1.65;")= project.details
+                    h2.fw-bold.mb-3= project.title
+                    p.project-summary.mb-2= project.summary
+                    p.project-details.mb-3= project.details
                     .tech-badges(style="display: flex; flex-wrap: wrap; gap: 0.45rem;")
                       each tag in project.tags
-                        span.badge(style="background: #edf2f7; color: #2d3748; border: 1px solid rgba(45, 55, 72, 0.08); padding: 0.42rem 0.72rem; border-radius: 0.65rem; font-size: 0.78rem;")= tag
-                    a.btn.btn-primary.mt-4.project-action(href=project.link, target="_blank", style="background: linear-gradient(135deg, #111827 0%, #1e3a8a 100%); border: none; border-radius: 1.5rem; padding: 0.72rem 1.5rem; font-weight: 600; box-shadow: 0 4px 15px rgba(17, 24, 39, 0.24); transition: all 0.3s ease;")
-                      i.bi.me-2(class=project.linkIcon || 'bi-github')
-                      span= project.linkLabel || 'Voir sur GitHub'
+                        span.badge= tag
+                    .project-actions
+                      each action in projectLinks
+                        a.btn.btn-primary.mt-4.project-action(href=action.url, target="_blank", rel="noopener noreferrer", aria-label=`${project.title} — ${action.label}`)
+                          i.bi.me-2(class=action.icon)
+                          span= action.label
 
       // Call to action section
       section.py-5.bg-gradient-primary-to-secondary.text-white
